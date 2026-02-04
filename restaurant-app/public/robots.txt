@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restaurant-app-blush-ten.vercel.app/sitemap.xml
